@@ -1,0 +1,50 @@
+.work{
+    position: relative;
+    z-index: 1;
+}
+.experience-section {
+  background-color: #0d0d0d;
+  color: #eaeaea;
+  padding: 40px 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #00ffc3;
+  text-align: center;
+}
+
+.experience-card {
+  background-color: #1a1a1a;
+  border-left: 4px solid #00ffc3;
+  padding: 20px 24px;
+  margin-bottom: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 255, 195, 0.1);
+}
+
+.company,
+.duration {
+  font-size: 0.95rem;
+  color: #b5b5b5;
+}
+
+.responsibilities {
+  margin-top: 10px;
+  padding-left: 20px;
+  list-style-type: disc;
+}
+
+.project-link {
+  margin-top: 12px;
+  display: inline-block;
+  color: #00ffc3;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.project-link:hover {
+  text-decoration: underline;
+}

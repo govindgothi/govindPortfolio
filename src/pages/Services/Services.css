@@ -1,0 +1,6 @@
+.service{
+    width: 100%;
+    background-color: aqua;
+    position: relative;
+    z-index: 10;
+}
